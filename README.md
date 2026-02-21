@@ -42,7 +42,7 @@ kbdrill config editor vim
 That's it — kbdrill will remember. This works with editors that need flags too:
 
 ```
-kbdrill config editor "vscode --wait"
+kbdrill config editor "code --wait"
 ```
 
 The config is saved in `~/.config/kbdrill/config.toml`. You can check what's set with:
