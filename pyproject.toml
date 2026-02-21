@@ -1,0 +1,14 @@
+[project]
+name = "kbdrill"
+version = "0.1.0"
+description = "A keyboard drilling tool — practice typing by retyping code snippets"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+kbdrill = "kbdrill:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
